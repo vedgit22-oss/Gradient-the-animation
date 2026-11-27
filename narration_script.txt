@@ -1,0 +1,23 @@
+THE GRADIENT: DIRECTION OF STEEPEST INCREASE
+Full narration script for the video timing (voice recording is about 4 minutes 31 seconds; credits hold for a few seconds afterward).
+Read at a measured pace. Timestamps are approximate; leave short pauses where the animation shows moving points and arrows.
+
+SCENE 1 — OPENING / HOOK | 0:00–0:24
+Imagine standing on a hill with a map that shows contour lines instead of a picture of the whole landscape. You know where you are, but which direction should you walk to climb as quickly as possible? This question leads to one of the most useful ideas in multivariable calculus: the gradient.
+
+SCENE 2 — WHAT THE GRADIENT MEANS | 0:24–1:13
+Suppose the height of the landscape is given by a function f of x and y. The pair x and y tells us where we are on the ground, and f of x comma y gives the height at that location. The partial derivative with respect to x measures how height changes as we move in the x direction while y stays fixed. The partial derivative with respect to y measures the change as we move in the y direction while x stays fixed. Put those two slopes together and we get the gradient: nabla f equals the pair f sub x, f sub y. So the gradient is a vector attached to each point. Its components describe the local slopes in the two coordinate directions.
+
+SCENE 3 — CONTOURS AND GEOMETRY | 1:13–1:58
+For a clear example, use f of x comma y equals x squared plus two y squared. This surface has its lowest point at the origin. Its contour lines are ellipses: each ellipse connects points that have the same height. The small arrows show the gradient at different locations. At the highlighted point, the gradient points across the contour. The green tangent lies along the contour, where height stays constant. These directions meet at a right angle. Watch the point move around its contour: its location changes, but its height does not. Moving across the contours toward larger values climbs the surface. Where contours are closer together, height changes more rapidly over a short distance.
+
+SCENE 4 — WORKED EXAMPLE | 1:58–3:05
+Now find the gradient at the point one comma one. Our function is x squared plus two y squared. For the partial derivative with respect to x, treat y as constant. The derivative of x squared is two x, so f sub x equals two x. For the partial derivative with respect to y, treat x as constant. The derivative of two y squared is four y, so f sub y equals four y. Therefore the gradient is the vector two x comma four y. At one comma one, it becomes the vector two comma four. The small diagram builds this vector from its horizontal and vertical components: two in the x direction and four in the y direction. The moving point follows the resulting direction uphill. To describe direction without length, divide the vector by its magnitude. Its magnitude is the square root of two squared plus four squared, which is two square root five. The unit direction is one over square root five comma two over square root five.
+
+SCENE 5 — WHY IT IS THE STEEPEST DIRECTION | 3:05–3:57
+The rate of change in a unit direction u is the gradient dotted with u. A dot product equals the product of the vector lengths and the cosine of the angle between them. Because u has length one, the rate is the magnitude of the gradient times cosine theta. The rotating arrow shows that angle. When theta is zero degrees, u points in the same direction as the gradient. Cosine is one, so the rate is as large as possible: it equals the gradient's magnitude. At ninety degrees, cosine is zero, so there is no instantaneous change in height. At one hundred eighty degrees, cosine is negative one, giving the fastest decrease. This is also why the gradient is perpendicular to a contour: moving along a contour has zero instantaneous change in height.
+
+SCENE 6 — SUMMARY | 3:57–4:31
+Remember these three ideas. The gradient collects the partial derivatives into a vector. It points perpendicular to a level curve and toward increasing function values. Its direction gives the steepest ascent, and its length gives the maximum rate of increase per unit distance. In our example at one comma one, the gradient is two comma four, the unit direction is one over square root five comma two over square root five, and the maximum rate is two square root five. At every point, the gradient turns local slopes into a direction.
+
+END
